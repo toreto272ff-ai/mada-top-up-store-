@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MADA TOP UP</title>
+<meta name="description" content="Recharge de diamants Free Fire à Madagascar via MVola ou Orange Money.">
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#14101c;color:#fff;margin:0;padding:16px;text-align:center}
+.bg{position:fixed;top:0;left:0;width:100%;height:260px;background:linear-gradient(180deg,#3b1d5c,#14101c);background-size:cover;background-position:center;z-index:-1;opacity:.5}
+.bg{background-image:url('https://www.facebook.com/share/19ywh8fNNV/');}
+h1{color:#ffd400;font-weight:normal;font-size:26px;margin:8px 0}
+h2{color:#a78bfa;font-weight:normal;font-size:18px;margin:22px 0 10px}
+h3{font-weight:normal;color:#ff6b76;margin:8px 0}
+p,li,span,small{font-weight:normal}
+.tag{font-size:22px;color:#ffd400;font-weight:normal;line-height:1.3}
+.bio{color:#cfc6e8;font-size:14px}
+.waf{display:inline-flex;align-items:center;gap:6px;color:#25d366;text-decoration:none;font-size:14px;margin-bottom:8px}
+.tip{background:#241b38;border:1px solid #7c3aed;border-radius:10px;padding:10px;margin:12px auto;max-width:420px;font-size:13px;color:#e6dcff;min-height:48px}
+.why,.how{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:520px;margin:0 auto;text-align:left}
+.why div,.how div{background:#241b38;border:1px solid #3b2d5c;border-radius:8px;padding:8px;font-size:13px}
+.why b,.how b{color:#ffd400;font-weight:normal}
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:520px;margin:0 auto}
+.p{background:#241b38;border:1px solid #3b2d5c;border-radius:10px;padding:10px;display:block;cursor:pointer}
+.p:has(input:checked){border-color:#ffd400;background:#33254f}
+.p em{color:#ff6b76;font-size:11px;font-style:normal}
+.p b{font-weight:normal;font-size:16px;color:#fff}
+.p small{display:block;color:#a99cc9;font-size:11px}
+.price{color:#ffd400;font-size:14px}
+.ic{font-size:18px}
+.note{color:#a99cc9;font-size:12px;max-width:420px;margin:8px auto}
+.total{display:flex;justify-content:space-between;max-width:420px;margin:10px auto;background:#241b38;border:1px solid #ffd400;border-radius:8px;padding:10px;font-size:15px}
+.ids{max-width:420px;margin:0 auto;display:grid;gap:8px}
+.ids input{background:#fff;color:#111;border:2px solid #ffd400}
+.ids input::placeholder{color:#777}
+input,select{width:100%;padding:10px;border-radius:8px;border:1px solid #3b2d5c;background:#1b1428;color:#fff;font-size:14px}
+.sec{max-width:420px;margin:12px auto;background:#241b38;border:1px solid #ff4655;border-radius:10px;padding:10px;text-align:left;font-size:13px}
+.sec li{margin:6px 0;color:#e6dcff;list-style:none}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:0 auto}
+.pay .p{display:flex;align-items:center;gap:8px;text-align:left}
+.pay .pr{display:block;color:#a78bfa;font-size:13px}
+button{background:#7c3aed;color:#fff;border:0;padding:12px 18px;border-radius:8px;font-size:15px;cursor:pointer;font-weight:normal;margin-top:10px}
+button.mini{background:#3b2d5c;padding:8px 12px;font-size:13px}
+.n{color:#a99cc9;font-size:12px;max-width:420px;margin:8px auto}
+.booyah{display:grid;gap:8px;max-width:420px;margin:0 auto}
+.booyah .p{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.socialcol{position:fixed;left:10px;bottom:20px;display:flex;flex-direction:column;gap:10px;z-index:20}
+.socialcol a{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#241b38;border:1px solid #7c3aed}
+.faq{max-width:520px;margin:0 auto;text-align:left}
+.fq{width:100%;text-align:left;background:#241b38;border:1px solid #3b2d5c;color:#fff;border-radius:8px;padding:10px;margin:6px 0;font-size:14px;display:flex;justify-content:space-between}
+.fa{display:none;background:#1b1428;border-radius:8px;padding:10px;font-size:13px;color:#cfc6e8;margin:-2px 0 6px}
+.fa.open{display:block}
+.box{background:#241b38;border:1px solid #3b2d5c;border-radius:10px;padding:12px}
+.trustbar{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;max-width:520px;margin:10px auto;font-size:12px;color:#cfc6e8}
+.trustbar span{background:#241b38;border:1px solid #3b2d5c;border-radius:20px;padding:6px 12px}
+.socialproof{max-width:420px;margin:10px auto;background:#241b38;border:1px solid #ffd400;border-radius:10px;padding:10px;font-size:13px;color:#e6dcff}
+.socialproof b{color:#ffd400;font-weight:normal}
+.stickycta{position:fixed;bottom:0;left:0;width:100%;background:#1b1428;border-top:1px solid #7c3aed;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30}
+.stickycta .price{font-size:16px}
+.stickycta button{margin:0;padding:12px 20px;font-size:15px}
+.urgency{color:#ff6b76;font-size:12px;max-width:420px;margin:6px auto}
+.testimonials{max-width:520px;margin:0 auto;display:grid;gap:8px}
+.testimonials .t{background:#241b38;border:1px solid #3b2d5c;border-radius:10px;padding:10px;font-size:13px;color:#cfc6e8;text-align:left}
+.testimonials .t b{color:#ffd400;font-weight:normal}
+.glow{position:fixed;bottom:0;left:0;width:100%;height:90px;background:linear-gradient(to top,rgba(255,255,255,.15),transparent);pointer-events:none}
+@media(max-width:600px){.stickycta{padding:8px 12px}.stickycta button{padding:10px 14px;font-size:14px}}
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<a class="waf" href="https://wa.me/261326207067?text=Bonjour%20MADA%20TOP%20UP%2C%20j%27ai%20une%20question%20avant%20de%20payer." target="_blank">💬 WhatsApp</a>
+
+<header><h1>MADA TOP UP</h1><p class="bio">Recharge ouverte · Recharge tes diamants sans compte bancaire</p></header>
+
+<section>
+<p class="tag">Recharge diamant<br>sur <i>Free Fire</i></p>
+<p class="bio">Recharge tes diamants sans compte bancaire dans ce site</p>
+<div class="tip"><b>Astuce</b> — <span id="tipTxt">Évitez les achats impulsifs : attendez 24 h avant de dépenser.</span></div>
+<div class="trustbar">
+<span>🔒 Paiement sécurisé</span><span>⚡ Livraison rapide</span><span>💬 Support WhatsApp</span><span>✔ Garantie</span>
+</div>
+<div class="socialproof"><b>⭐ 4,8/5</b> — Plus de 500 recharges livrées à Madagascar.</div>
+<p class="bio">✔ Paiement vérifié avant livraison · ✔ ID joueur uniquement · ✔ Mot de passe jamais demandé · ✔ Livraison dès vérification</p>
+</section>
+
+<main>
+<h2>1 · Pourquoi nous choisir</h2>
+<div class="why">
+<div><b>Prix clairs</b><br>Prix affichés en Ariary, sans surprise.</div>
+<div><b>Paiement local</b><br>MVola et Orange Money acceptés.</div>
+<div><b>Sécurité</b><br>ID uniquement, mot de passe jamais demandé.</div>
+<div><b>Support</b><br>Question avant achat ou problème de paiement : on répond.</div>
+<div><b>Suivi</b><br>Numéro de commande pour vérifier le statut.</div>
+<div><b>Rapidité</b><br>Livraison dès que le paiement est vérifié.</div>
+<div><b>Garantie</b><br>Corrigé ou remboursé si le problème vient de l’administrateur.</div>
+<div><b>Simple</b><br>Étapes claires, sans compte à créer.</div>
+</div>
+
+<h2>2 · Comment ça marche</h2>
+<div class="how">
+<div><b>1</b> Choisissez votre pack</div>
+<div><b>2</b> Remplissez votre ID et vos infos</div>
+<div><b>3</b> Payez par MVola ou Orange Money</div>
+<div><b>4</b> Envoyez le reçu sur WhatsApp</div>
+</div>
+
+<h2>Votre compte joueur</h2>
+<div class="ids">
+<input id="pn" placeholder="Nom de joueur (pseudo)" maxlength="30" required>
+<input id="id" placeholder="ID joueur, ex : 1234567890" inputmode="numeric" required>
+</div>
+
+<h2>3 · Choisissez votre pack</h2>
+<div class="packs" id="packs"></div>
+<button type="button" class="mini" id="plus">+ Plus de packs</button>
+<p class="note">Les packs marqués « Officiel » sont ceux proposés directement dans le jeu. Les autres montants sont préparés en combinant des packs officiels.</p>
+<div class="total"><span>Total à payer</span><span id="tot">5 500 Ar</span></div>
+
+<h2>4 · Largage spécial</h2>
+<div class="booyah">
+<div class="p"><div><b>🎁 Largage spécial</b><br><small>Offre à 0,99 $ · contenu variable</small></div><span class="price">5 100 Ar</span><button class="mini" onclick="cmdPass('Largage spécial - 5 100 Ar')">Commander</button></div>
+</div>
+<p class="note">Le contenu du Largage spécial varie selon l’offre (103, 162, 364 ou 468 💎).</p>
+
+<h2>5 · Booyah Pass</h2>
+<div class="booyah">
+<div class="p"><div><b>🏆 Booyah Pass Premium</b><br><small>4,99 $</small></div><span class="price">25 800 Ar</span><button class="mini" onclick="cmdPass('Booyah Pass Premium - 25 800 Ar')">Commander</button></div>
+<div class="p"><div><b>👑 Booyah Pass Premium Plus</b><br><small>9,99 $</small></div><span class="price">51 700 Ar</span><button class="mini" onclick="cmdPass('Booyah Pass Premium Plus - 51 700 Ar')">Commander</button></div>
+</div>
+
+<h2>6 · Option de paiement</h2>
+<div class="pay">
+<label class="p"><input type="radio" name="m" value="MVola" checked><div><b>MVola</b><span class="pr">034 01 588 55</span></div></label>
+<label class="p"><input type="radio" name="m" value="Orange Money"><div><b>Orange Money</b><span class="pr">032 62 07 06 7</span></div></label>
+</div>
+
+<h2>Vos informations de paiement</h2>
+<div class="ids">
+<input id="pnum" placeholder="Numéro utilisé pour le paiement" inputmode="tel" required>
+<input id="pname" placeholder="Nom du titulaire du numéro" maxlength="40" required>
+</div>
+
+<p class="urgency">⏳ Offre valable aujourd’hui — stock limité sur certains packs.</p>
+
+<button type="button" onclick="envoyer()">Recharger maintenant</button>
+<p class="n">Après validation, vérifiez votre commande puis envoyez-la sur WhatsApp avec la capture du reçu.</p>
+
+<div class="sec">
+<h3>⚠️ Règles</h3>
+<ul>
+<li><b>01</b> — Les ventes seront validées une fois l’argent transféré.</li>
+<li><b>02</b> — Les achats annulés (si les problèmes ne viennent pas de l’administrateur) ne seront remboursés qu’à moitié.</li>
+<li><b>03</b> — Vérifiez bien votre ID avant d’effectuer un achat.</li>
+</ul>
+</div>
+
+<h2>Suivre ma commande</h2>
+<div class="box">
+<input id="trackId" placeholder="N° de commande, ex : MT-XXXX">
+<button class="mini" onclick="suivre()">Vérifier</button>
+<p class="n" id="trackRes">Entrez votre numéro de commande pour voir le statut.</p>
+</div>
+
+<h2>Questions fréquentes</h2>
+<div class="faq" id="faq"></div>
+
+<h2>Ce que disent nos clients</h2>
+<div class="testimonials">
+<div class="t"><b>⭐⭐⭐⭐⭐</b><br>« Recharge reçue en moins de 10 minutes, service sérieux. » — Andry, Antananarivo</div>
+<div class="t"><b>⭐⭐⭐⭐⭐</b><br>« Prix clairs, paiement MVola facile, je recommande. » — Fanja, Toamasina</div>
+<div class="t"><b>⭐⭐⭐⭐</b><br>« Bon suivi, j’ai pu vérifier ma commande sur WhatsApp. » — Mamy, Mahajanga</div>
+</div>
+</main>
+
+<div class="stickycta">
+<span class="price" id="stickyPrice">5 500 Ar</span>
+<button onclick="envoyer()">Recharger maintenant</button>
+</div>
+
+<div class="socialcol">
+<a href="https://www.facebook.com/share/19wDXaQLk7/" target="_blank" aria-label="Facebook">
+<svg viewBox="0 0 24 24" width="24" height="24"><path fill="#1877f2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
+<a href="https://wa.me/261326207067" target="_blank" aria-label="WhatsApp">
+<svg viewBox="0 0 24 24" width="24" height="24"><path fill="#25d366" d="M12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0zm0 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
+<a href="https://vm.tiktok.com/ZS951xnS1Xy6n-wS0yA/" target="_blank" aria-label="TikTok">
+<svg viewBox="0 0 24 24" width="24" height="24"><path fill="#fff" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.8a5.8 5.8 0 0 0-.8-.1 5.7 5.7 0 1 0 5.7 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></a>
+</div>
+
+<div class="glow"></div>
+
+<script>
+const packs=[
+["25",1400,""],["50",2750,""],["100",5500,"Officiel"],["150",8200,""],["200",10900,""],["300",16300,""],
+["310",16800,"Officiel"],["350",19000,""],["400",21700,""],["500",27100,""],["520",28100,"Officiel"],
+["600",32500,""],["700",37900,""],["800",43200,""],["1000",50900,""],["1060",53900,"Officiel"],
+["1500",76400,""],["2000",101700,""],["2180",107200,"Officiel"],["3000",147500,""],["4000",196700,""],
+["5000",245900,""],["5600",267600,"Officiel"],["7000",334400,""],["10000",477700,""],["11500",535100,"Officiel"]
+];
+const fmt=n=>n.toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+' Ar';
+let shown=8;
+function render(){
+document.getElementById('packs').innerHTML=packs.slice(0,shown).map((p,i)=>
+`<label class="p"><em>${p[2]}</em><input type="radio" name="pack" value="${p[0]}" data-prix="${p[1]}" ${i==2?'checked':''} onchange="maj()"><span class="ic">💎</span><b>${p[0]}</b><small>diamants</small><span class="price">${fmt(p[1])}</span></label>`).join('');
+maj();
+}
+function maj(){
+const c=document.querySelector('input[name=pack]:checked');
+document.getElementById('tot').textContent=c?fmt(+c.dataset.prix):'—';
+document.getElementById('stickyPrice').textContent=c?fmt(+c.dataset.prix):'—';
+}
+document.getElementById('plus').onclick=()=>{shown=packs.length;render();document.getElementById('plus').style.display='none';};
+function cmdPass(t){
+const msg='Bonjour MADA TOP UP, je veux commander : '+t+'. Mon pseudo et mon ID joueur : ';
+window.open('https://wa.me/261326207067?text='+encodeURIComponent(msg),'_blank');
+}
+function envoyer(){
+const c=document.querySelector('input[name=pack]:checked');
+const pn=document.getElementById('pn').value.trim();
+const id=document.getElementById('id').value.trim();
+const num=document.getElementById('pnum').value.trim();
+const nom=document.getElementById('pname').value.trim();
+const m=document.querySelector('input[name=m]:checked').value;
+if(!c||!pn||!id||!num||!nom){alert('Remplissez tous les champs et choisissez un pack.');return;}
+const ref='MT-'+Math.random().toString(36).slice(2,7).toUpperCase();
+const msg=`Bonjour MADA TOP UP,\nCommande : ${ref}\nPack : ${c.value} diamants\nTotal : ${fmt(+c.dataset.prix)}\nPseudo : ${pn}\nID joueur : ${id}\nPaiement : ${m}\nNuméro payé : ${num}\nTitulaire : ${nom}\nJe vais envoyer la capture du reçu.`;
+window.open('https://wa.me/261326207067?text='+encodeURIComponent(msg),'_blank');
+document.getElementById('trackRes').textContent='Votre numéro de commande : '+ref+' — gardez-le pour le suivi.';
+}
+function suivre(){
+const t=document.getElementById('trackId').value.trim();
+document.getElementById('trackRes').textContent=t?('Commande '+t+' : envoyez ce numéro sur WhatsApp pour connaître le statut.'):'Entrez votre numéro de commande.';
+}
+const astuces=[
+"Évitez les achats impulsifs : attendez 24 h avant de dépenser.",
+"Participez aux événements hebdomadaires pour gagner plus de récompenses.",
+"Utilisez les codes promo officiels pour obtenir des bonus.",
+"Regardez nos vidéos TikTok pour des astuces de jeu et des offres.",
+"Vérifiez toujours votre ID joueur avant de payer.",
+"Gardez la capture de votre reçu MVola ou Orange Money.",
+"Les packs « Officiel » sont ceux proposés directement dans le jeu.",
+"Ne donnez jamais votre mot de passe Free Fire à personne."
+];
+let ti=0;
+function tourne(){
+document.getElementById('tipTxt').textContent=astuces[ti%astuces.length];
+ti++;
+}
+setInterval(tourne,7000);
+const faq=[
+["Comment ça marche ?","Choisissez un pack, remplissez votre ID et vos informations de paiement, validez, puis envoyez la commande sur WhatsApp avec la capture du reçu."],
+["Combien de temps pour recevoir les diamants ?","La livraison se fait dès que le paiement est vérifié. Envoyez la capture du reçu juste après le paiement."],
+["Est-ce que je dois donner mon mot de passe ?","Non. Jamais. Seul l’ID joueur est nécessaire."],
+["Que se passe-t-il si je me trompe d’ID ?","Vérifiez deux fois avant de payer, car une erreur est difficile à récupérer."],
+["Puis-je payer avec MVola ou Orange Money ?","Oui. Les deux sont acceptés. Envoyez toujours la capture du reçu."],
+["Puis-je annuler ma commande ?","Si l’annulation ne vient pas d’une faute de l’administrateur, le remboursement est limité à la moitié."],
+["Comment suivre ma commande ?","Gardez le numéro de commande affiché après validation et demandez le statut sur WhatsApp."],
+["Y a-t-il une garantie ?","Oui. Si le problème vient de l’administrateur, la commande est corrigée ou remboursée."]
+];
+document.getElementById('faq').innerHTML=faq.map(f=>
+`<button class="fq" onclick="this.nextElementSibling.classList.toggle('open')"><span>${f[0]}</span><b>+</b></button><div class="fa"><p>${f[1]}</p></div>`).join('');
+render();
+</script>
+</body>
+</html>
