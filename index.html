@@ -114,4 +114,163 @@ footer{margin-top:34px;padding:22px 0;border-top:1px solid var(--line);text-alig
 
 <h2 class="st"><i>1</i>Ton compte joueur</h2>
 <label class="field"><span>Pseudo en jeu</span><input type="text" id="pn" placeholder="Ton pseudo Free Fire" maxlength="30" autocomplete="off"></label>
-<label class="field"><span>ID joueur (8 à 12 chiffres)</span><input type="text" id="id" placeholder="Ex : 1234567890" inputmode="numeric" maxlength="12" autocomplete=
+<label class="field"><span>ID joueur (8 à 12 chiffres)</span><input type="text" id="id" placeholder="Ex : 1234567890" inputmode="numeric" maxlength="12" autocomplete="off"></label>
+<p class="note">Tu trouves ton ID dans Free Fire, sur ton profil. Vérifie-le bien : une erreur d’ID est difficile à rattraper.</p>
+
+<h2 class="st"><i>2</i>Choisis ton pack</h2>
+<div class="grid" id="packs"></div>
+<button type="button" class="mini alt more" id="plus">Voir tous les packs</button>
+<p class="note">Les packs « Officiel » existent tels quels dans le jeu. Les autres montants sont préparés en combinant des packs officiels.</p>
+
+<h2 class="pl">Offres spéciales</h2>
+<div class="row"><div><b>Largage spécial</b><small>Offre à 0,99 $, contenu variable (103, 162, 364 ou 468 diamants)</small></div><span class="pr">5 100 Ar</span><button class="mini" onclick="cmd('Largage spécial - 5 100 Ar')">Commander</button></div>
+<div class="row"><div><b>Booyah Pass Premium</b><small>4,99 $</small></div><span class="pr">25 800 Ar</span><button class="mini" onclick="cmd('Booyah Pass Premium - 25 800 Ar')">Commander</button></div>
+<div class="row"><div><b>Booyah Pass Premium Plus</b><small>9,99 $</small></div><span class="pr">51 700 Ar</span><button class="mini" onclick="cmd('Booyah Pass Premium Plus - 51 700 Ar')">Commander</button></div>
+
+<h2 class="st"><i>3</i>Paie avec ton mobile money</h2>
+<div class="pay">
+<label class="pm"><input type="radio" name="m" value="MVola" checked><img class="lg" alt="" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCABwAHADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD5+NJSmkr9LPiQooooAKKKKACiiigAooooAKKKKACiiigBTSUppKACr+g6Pqeu6nHpukWUt5dyfdjjHbuSegA9TxVewtLi+voLK0iaa4uJFiijXqzMcAfma+v/AIYeCbDwV4fSzhVJb+VQ17cgcyv6A/3B0A/Hqa+G4541o8L4WLUeetO/LHppvJ+S+9vRdWvbyTJp5nVabtBbv9F5nlvhr9n6eSBZfEWuiByOYLKMOV+rtx+Qrbuf2fvDbREW2uavFJjhnEbj8to/nXsdFfzriPEviavV9p9ZcfJKKS+VvzufoFPhzLoR5fZ39W7nzJ4n+BfivTQ0ukTWuswjosZ8qb/vljg/g1eZapp1/pd21nqVlcWdwvWKeMo35GvuiqGuaNpOuWRs9Y062voD0SaMNt9weqn3GK+vyTxnzDDtQzKkqsf5o+7L7vhfpaPqeTjeD6E7vDy5X2eq/wA/zPhyivoHxv8AAW2lD3XhK+MD9fsd2xZD7LJ1H/As/WvEfEWgax4evzY61p09lP2Ei8OPVWHDD3BNft3D/GGU5/H/AGOreXWL0kvl19VdeZ8Zj8pxWBf76OndbfeZlFFFfTHmhRRRQAppKU0lAHqf7M2irqPj9tSlTdFpds0y5HHmN8ifoWP4V9P15D+yzpf2bwZf6qy4e+vNin1SJcD/AMeZq7j4meK18GeFJdaNqt3IJo4o4Wk2B2Y+uDjABPTtX8neIdavnvFk8Jh1zNONOK8+u+i95s/U+H4QwOVqrU0TvJ/16HTUV5L8Nvi7e+MfFkGiL4dhtY3jkllmF2zlFVc9Nozk4HXvUPxA+NEnhjxffaDBoEV6toyqZmuyhZigYjAU9Ccde1eGuAc+ePeXKj+9Uee3NH4b2vfmtv0vfyO3+3sCqH1jn929r2e+/Y9gorm/AfidvEPgq28S6jbQaXHPvba0+VRFYqGLMBjODV618TeG7qKaW28QaTNHBgyul5GRHk4GTnjkgV87XyvF0K1SjKm7wk4ytqk07WurrfzPQp4qjOEZqWklddNDWqjrmj6Xrmnvp+r2EF7bP1jlXIB9QeoPuMGl0/V9K1GVotP1SxvJFXcywXCSEDOMkKTxVbUfEvhzTZzb6hr+lWkwODHNdorD6gnIqaFDGQrpUYyVRaqyfMvPTVDqVKMoe+1yvvax4Z8SPgfeWAk1Hwi0l9bD5msZDmdB/sH+Me33vrXjEiPHI0cisjqSrKwwQR1BHY19z6dqFhqMPnaffWt5F/fgmWQfmpNcB8X/AIYWHi2zm1LTIo7bXkXKyDhbrH8D+/YN1HfI6ftnB3itXoVY4HPNVsp7Nf411Xnuut918Zm/C9OcXXwX3dH6f5HyrRT5o5IZXhlRo5EYq6sMFSDggj1zTK/oVNNXR8C1YU0fWg0+3iaeeOBBlpGCD6k4/rSbUVdgld2PsP4Q6d/Zfwz0C1K7Wa0WZx/tSEuf/Qq4r9qt3HgnS0XOxtSG78Inx/WvW7O3S0tIbWMYSGNYlHsoA/pWB8SPCkHjLwpcaNLL5EpYS282M+XKvQkdwckH2Nfxlkee0qHE1PNMV8LqOUn25m9fle5+wY3BTnlrw1PflsvkeGfswz2Nn4p1q/vZo4UttKaQs5xtQSKXP4ACvNvE+qSa34j1HV3BD3lzJOFPUBmJA/AYFejaV8DfFX9pEavPZWenRZaa4in8xmQcnYuM5IH8WK4f4faYutePNG01VJinvo9wPP7sNub/AMdBr+k8txeUVMxx2cYbEKq1CHNbVRjFSdr9W7Xa6W13PzvEUsVGhRwlSHL7ztfq3bp5XOi+MGr3cEuneCI5Wj0/QrKCGSIH5ZLjywzuw7kFsD0wfWl8cfDtfDHw70TxFLfSPe6g6LcW5UBEDoXUA9SQAM57/SrX7QPhfVbDx9qGr/Y55NP1JhNFOiFlDFQGQkdCCD17EVS8d+IvGHi7QNEt73QriCxs4ykLQ20hFw6qqlzkemBgccn8OPKK1Wpg8sqZfVjGlK8qzuryk43a11bc2721TXZG2KhGNXERrxbktI76K+n4WsO+HX9qaf8ADrxtrWkebHcLHa2xli4eOJnJkYEcjgDnsCTXI+Hf7BbUD/wkf9pi1Zfv2HlmQNnqQ/BHX0NeleD7nxZ4S+E66loWnXRurnWnNyrWTSr5CQhcOpGdpYnnjp1rifEV5ceKLuIWXg200+93HzBpltMPOJ9Y8kD8AK7ssxM6+NxrsvZznb2kZJSjyRjG0k+l4txavu7pLUxxFNQo0d+ZL4WnZ3ben36+h7/8AvD+g6VpGo6l4e1o6raahKgDSQeVLCUBzG4z97LZ7da9Lrzb9n3wnqvhbwpcnWI2t7q/uBN9nY/NEoXaN3ox5OO3HevRLu4gtbWW5uZUhghQySSOcKigZJPsBX8xcY1ViM9xDp1vbe8kpaXlZJL4Uk7WtdLW1+p+kZRH2eBhzQ5NNu33nyd8fLGGw+KmrpAoVJjHcEDszoC35nJ/GuDroPiJr48T+NNU1tAyxXE37kN1EagKmffaB+dc/X9f8PYevhsqw1HEfHGEE/VRSZ+TY+pCpiqk6ezk7feKa2/h/bfbPHWg2pGRJqMAI9vMBP8AKsQ11nwcVW+KPh0N0+3KfxAJH61pndV0ctxFRbxhN/dFsnBR5sRTi+rX5n2KeST6nNFIOgpa/hQ/bjJ8Y3ljYeFtSudSvfsNp9naOS48sv5W8bA20cnlhxXjvwU8NeCLbx1BeaH4xl1q9treV1tzpzwgAgKX3Hjjd0969i8X6BZeKPD9xomoyXCWtwULmBwr/KwYckHuB2rE8BfDjw94Lv7m+0h76Sa4iELG5lV8LuDcYUdSB+VfcZJneEy/IsXh/b1I1qt1yxUeSSsl7zcXJby2a0PExuDq18bSqckXCPV3un5JO3bc7HkdDil3N/eb86Sivhz27C5Oc5OfXNGT6n86gvbq1srWS7vbmG2t4xl5ZXCIo9yeBXjvj7466dZCSz8JQDULjkfbJlIgX3VeC/44H1r3cj4azPPavssDScu72ivV7L03fRHDjcxw2BhzVpW8ur+R6r4l1/R/DemNqOtX8VnbjhSxyzn+6qjlj7Cvmz4tfFa+8Xq+labFJYaLuyyMf3txjoXxwB32j8Se3C+Idd1fxBqLahrN/Ne3LcbpG4Ueijoo9hgVm1/R3B3hfgsjlHFYt+1rrVfyxf8AdXV/3n8kmfnub8S1sanSpe7D8X6/5BRRRX6mfMCmr3h7UpdG12w1aAZls7hJ1HrtYHH44x+NUTSVnVpQrU5U5q6as15PcqEnCSkt0fc+jalZ6vpVrqmnyiW1uoxLEw7g9vqOhHqDVuvkb4ZfEvWvBLNbRIl9pcjbntJWI2nuyN/CT34IPp3r2Kw+PPg2aANdWur2kuPmTyFkH4FW5/IV/J/EPhfnWW4qSwlJ1qTfuuOrt2a3uuulvM/Usv4lweIpL2suWXVP9Ger0V4xrf7QOiQoV0fQ7+8k7NcusKfkNxP6V514k+M3jfVw0dveQ6TA38NlHtfH++2W/LFTlXhTxFj2nUpqlHvN/orv70h4rijL6Hwy5n5f57H0z4g8QaJ4ftvtGtapa2EeMjzpAGb/AHV6n8BXknjH4+WUIe38K6a11J0F1eApGPcRj5j+JX6V4Dd3Nxd3DXN1PLcTvy0krl2b6k81DX6xkXg7lOCaqY6TrS7fDH7k7v5uz7Hy2O4uxVb3aC5F97/r5G34r8V+IPFFz5+uanPd4OUiJ2xR/wC6g4H5ZrFpKK/V8NhaOFpKjQgoxWySSS+SPlqlWdWTnN3b7hRRRW5AUUUUAKaSlNJQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQB//Z"><div><b>MVola</b><span>034 01 588 55</span></div><button type="button" class="cp" data-n="0340158855">Copier</button></label>
+<label class="pm"><input type="radio" name="m" value="Orange Money"><img class="lg" alt="" src="data:image/jpeg;base64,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"><div><b>Orange Money</b><span>032 62 070 67</span></div><button type="button" class="cp" data-n="0326207067">Copier</button></label>
+</div>
+<p class="note">Les deux comptes sont au nom de RAKOTONIRAINY Elie Charmant Mathieu. Vérifie le nom avant de valider le transfert.</p>
+<label class="field"><span>Numéro avec lequel tu paies</span><input type="tel" id="pnum" placeholder="Ex : 034 12 345 67" inputmode="tel" maxlength="14"></label>
+<label class="field"><span>Nom du titulaire de ce numéro</span><input type="text" id="pname" placeholder="Nom et prénom" maxlength="40"></label>
+
+<h2 class="st"><i>4</i>Envoie ta commande</h2>
+<div class="recap">
+<div><span>Pack</span><span id="rp">100 diamants</span></div>
+<div><span>Paiement</span><span id="rm">MVola</span></div>
+<div class="t"><span>Total à payer</span><span id="tot">5 500 Ar</span></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<button type="button" class="go" id="send">Commander sur WhatsApp</button>
+<p class="note">Fais le transfert, puis envoie la capture du reçu dans la conversation WhatsApp qui s’ouvre. On livre dès que le paiement est vérifié.</p>
+<div class="ok" id="ok"><b>Commande prête.</b> Ton numéro : <b id="ref"></b><br><span class="note">Garde-le pour suivre ta commande. Si WhatsApp ne s’est pas ouvert, </span><a id="relance" href="#" target="_blank" rel="noopener" style="color:var(--jaune)">touche ici</a>.</div>
+
+<h2 class="pl">Suivre ma commande</h2>
+<div class="trk"><input type="text" id="tk" placeholder="N° de commande, ex : MT-A1B2C"><button type="button" class="mini" id="tkb">Demander le statut</button></div>
+<p class="note">Le statut te sera donné sur WhatsApp par l’administrateur.</p>
+
+<h2 class="pl">Mes commandes sur ce téléphone</h2>
+<div id="mine"></div>
+
+<h2 class="pl">Dernières commandes livrées</h2>
+<div id="cmds"></div>
+
+<h2 class="pl">Avis des clients</h2>
+<div id="avis"></div>
+<p class="note">Seuls les avis de vrais clients sont affichés.</p>
+
+<h2 class="pl">Questions fréquentes</h2>
+<details><summary>Combien de temps pour recevoir mes diamants ?</summary><p>Dès que ton paiement est vérifié. Envoie la capture du reçu juste après le transfert pour aller plus vite.</p></details>
+<details><summary>Dois-je donner mon mot de passe ?</summary><p>Non, jamais. Seul ton ID joueur est nécessaire. Ne le donne à personne.</p></details>
+<details><summary>Je me suis trompé d’ID, que faire ?</summary><p>Écris-nous tout de suite sur WhatsApp avec ton numéro de commande. Une fois les diamants livrés sur un ID, on ne peut plus les récupérer.</p></details>
+<details><summary>Puis-je annuler ma commande ?</summary><p>Oui, avant la livraison. Si l’annulation ne vient pas d’une faute de l’administrateur, le remboursement est de la moitié. Si l’erreur vient de nous, la commande est corrigée ou remboursée en entier.</p></details>
+<details><summary>Pourquoi certains packs ne sont pas officiels ?</summary><p>Free Fire ne vend que certains montants. Les autres sont préparés en combinant des packs officiels, au même prix par diamant.</p></details>
+
+<button type="button" class="mini alt more" id="share">Partager le site à un ami</button>
+<div id="adm" class="recap" style="display:none"><b>Mode admin</b><p class="note">Remplis, copie la ligne, puis colle-la dans la liste « commandes » du script.</p><input type="text" id="a1" placeholder="Pseudo"><input type="text" id="a2" placeholder="Pack, ex : 310 diamants" style="margin-top:6px"><button type="button" class="mini" id="a3" style="margin-top:8px">Copier la ligne</button></div>
+
+<h2 class="pl">Règles</h2>
+<div class="rg"><h3>À lire avant de payer</h3><ul>
+<li>Une vente est validée une fois l’argent reçu.</li>
+<li>Vérifie bien ton ID avant de payer.</li>
+<li>Annulation sans faute de l’administrateur : remboursement de la moitié.</li>
+</ul></div>
+
+</div>
+
+<footer><div class="w">
+<div class="soc">
+<a href="https://www.facebook.com/share/19wDXaQLk7/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="#1877f2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
+<a href="https://wa.me/261326207067" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="#25d366" d="M12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0zm0 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
+<a href="https://vm.tiktok.com/ZS951xnS1Xy6n-wS0yA/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="#fff" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.8a5.8 5.8 0 0 0-.8-.1 5.7 5.7 0 1 0 5.7 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></a>
+</div>
+MADA TOP UP – service indépendant, non affilié à Garena.
+</div></footer>
+
+<div class="bar"><div class="w">
+<div><b id="bp">5 500 Ar</b><small id="bn">100 diamants</small></div>
+<button type="button" class="go" id="send2">Commander</button>
+</div></div>
+
+<script>
+/* ADMIN : ajoute ici les vraies commandes livrées et les vrais avis (jamais de faux). */
+const commandes=[]; /* ex : {pseudo:"Andry",pack:"310 diamants",date:"01/12"} */
+const avis=[];      /* ex : {nom:"Fanja",note:5,texte:"Livré en 10 minutes."} */
+
+const packs=[["25",1400,""],["50",2750,""],["100",5500,"Officiel"],["150",8200,""],["200",10900,""],["300",16300,""],["310",16800,"Officiel"],["350",19000,""],["400",21700,""],["500",27100,""],["520",28100,"Officiel"],["600",32500,""],["700",37900,""],["800",43200,""],["1000",50900,""],["1060",53900,"Officiel"],["1500",76400,""],["2000",101700,""],["2180",107200,"Officiel"],["3000",147500,""],["4000",196700,""],["5000",245900,""],["5600",267600,"Officiel"],["7000",334400,""],["10000",477700,""],["11500",535100,"Officiel"]];
+const $=i=>document.getElementById(i);
+const fmt=n=>n.toLocaleString('fr-FR').replace(/[\u202f\u00a0]/g,' ')+' Ar';
+const NUM='261326207067';
+let shown=8,sel=2;
+
+function render(){
+ $('packs').innerHTML=packs.slice(0,shown).map((p,i)=>{
+  const bd=p[0]=='310'?'<span class="bd">Le plus choisi</span>':(p[2]?'<span class="bd o">Officiel</span>':'');
+  return `<label class="pk">${bd}<input type="radio" name="pack" value="${i}" ${i==sel?'checked':''}><b>${p[0]}</b> <small style="display:inline">diamants</small><span class="pr">${fmt(p[1])}</span><small>${fmt(Math.round(p[1]/p[0]*100))} / 100 diamants</small></label>`;
+ }).join('');
+ document.querySelectorAll('input[name=pack]').forEach(r=>r.onchange=()=>{sel=+r.value;maj()});
+ maj();
+}
+function maj(){
+ const p=packs[sel];
+ $('rp').textContent=p[0]+' diamants';$('tot').textContent=fmt(p[1]);
+ $('bp').textContent=fmt(p[1]);$('bn').textContent=p[0]+' diamants';
+ $('rm').textContent=document.querySelector('input[name=m]:checked').value;
+}
+$('plus').onclick=()=>{shown=packs.length;render();$('plus').style.display='none'};
+document.querySelectorAll('input[name=m]').forEach(r=>r.onchange=maj);
+document.querySelectorAll('.cp').forEach(b=>b.onclick=e=>{
+ e.preventDefault();e.stopPropagation();
+ try{navigator.clipboard.writeText(b.dataset.n);b.textContent='Copié';setTimeout(()=>b.textContent='Copier',1500)}catch(x){b.textContent=b.dataset.n}
+});
+
+/* mémoriser les infos du joueur pour ses prochaines recharges */
+const K=['pn','id','pnum','pname'];
+try{K.forEach(k=>{const v=localStorage.getItem('mt_'+k);if(v)$(k).value=v})}catch(e){}
+
+function wa(msg){return 'https://wa.me/'+NUM+'?text='+encodeURIComponent(msg)}
+function cmd(t){window.open(wa('Bonjour MADA TOP UP, je veux commander : '+t+'. Mon pseudo et mon ID joueur : '),'_blank')}
+
+function envoyer(){
+ const v={};K.forEach(k=>v[k]=$(k).value.trim());
+ K.forEach(k=>$(k).classList.remove('bad'));
+ const tel=v.pnum.replace(/\s/g,'');
+ let e='',f=null;
+ if(!v.pn){e='Écris ton pseudo.';f='pn'}
+ else if(!/^\d{8,12}$/.test(v.id)){e='Ton ID doit avoir 8 à 12 chiffres.';f='id'}
+ else if(!/^03\d{8}$/.test(tel)){e='Ton numéro doit commencer par 03 et avoir 10 chiffres.';f='pnum'}
+ else if(v.pname.length<3){e='Écris le nom du titulaire du numéro.';f='pname'}
+ $('err').textContent=e;
+ if(f){$(f).classList.add('bad');$(f).scrollIntoView({block:'center'});$(f).focus();return}
+ try{K.forEach(k=>localStorage.setItem('mt_'+k,v[k]))}catch(x){}
+ const p=packs[sel],m=document.querySelector('input[name=m]:checked').value;
+ const ref='MT-'+Date.now().toString(36).slice(-5).toUpperCase();
+ const msg=`Bonjour MADA TOP UP,\nCommande : ${ref}\nPack : ${p[0]} diamants\nTotal : ${fmt(p[1])}\nPseudo : ${v.pn}\nID joueur : ${v.id}\nPaiement : ${m}\nNuméro payé : ${v.pnum}\nTitulaire : ${v.pname}\nJe t’envoie la capture du reçu.`;
+ saveOrder(ref,p);$('ref').textContent=ref;$('relance').href=wa(msg);$('ok').classList.add('on');
+ window.open(wa(msg),'_blank');
+}
+$('send').onclick=envoyer;$('send2').onclick=envoyer;
+$('tkb').onclick=()=>{
+ const t=$('tk').value.trim();
+ if(!t){$('tk').classList.add('bad');return}
+ $('tk').classList.remove('bad');
+ window.open(wa('Bonjour MADA TOP UP, quel est le statut de ma commande '+t+' ?'),'_blank');
+};
+
+$('cmds').innerHTML=commandes.length?commandes.slice(0,8).map(c=>`<div class="row"><div><b>${c.pseudo}</b><small>${c.pack} · ${c.date}</small></div><span class="pr">Livré</span></div>`).join(''):'<div class="vide">Les premières commandes livrées apparaîtront ici.</div>';
+$('avis').innerHTML=avis.length?'<p class="note"><b>'+(avis.reduce((a,x)=>a+x.note,0)/avis.length).toFixed(1).replace('.',',')+'/5</b> sur '+avis.length+' avis</p>'+avis.map(a=>`<div class="row"><div><b>${'★'.repeat(a.note)} ${a.nom}</b><small>${a.texte}</small></div></div>`).join(''):'<div class="vide">Aucun avis pour l’instant. Après ta recharge, envoie-nous ton avis sur WhatsApp.</div>';
+function orders(){try{return JSON.parse(localStorage.getItem('mt_orders')||'[]')}catch(e){return []}}
+function saveOrder(ref,p){try{const o=orders();o.unshift({ref:ref,i:packs.indexOf(p),d:new Date().toLocaleDateString('fr-FR')});localStorage.setItem('mt_orders',JSON.stringify(o.slice(0,5)))}catch(e){}renderMine()}
+function renderMine(){const o=orders();$('mine').innerHTML=o.length?o.map(x=>`<div class="row"><div><b>${x.ref}</b><small>${packs[x.i][0]} diamants · ${x.d}</small></div><button class="mini alt" onclick="statut('${x.ref}')">Statut</button><button class="mini" onclick="again(${x.i})">Recommander</button></div>`).join(''):'<div class="vide">Tes commandes passées depuis ce téléphone apparaîtront ici.</div>'}
+function statut(r){window.open(wa('Bonjour MADA TOP UP, quel est le statut de ma commande '+r+' ?'),'_blank')}
+function again(i){sel=i;if(i>=shown){shown=packs.length;$('plus').style.display='none'}render();$('send').scrollIntoView({block:'center'})}
+$('share').onclick=()=>{const d={title:'MADA TOP UP',text:'Recharge Free Fire en Ariary avec MVola ou Orange Money',url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else{try{navigator.clipboard.writeText(d.url);$('share').textContent='Lien copié'}catch(e){}}};
+if(/admin/.test(location.search))$('adm').style.display='block';
+$('a3').onclick=()=>{const d=new Date(),z=n=>('0'+n).slice(-2),c=t=>t.replace(/["\\]/g,'');const l='{pseudo:"'+c($('a1').value)+'",pack:"'+c($('a2').value)+'",date:"'+z(d.getDate())+'/'+z(d.getMonth()+1)+'"},';try{navigator.clipboard.writeText(l)}catch(e){}$('a3').textContent='Copié'};
+renderMine();
+render();
+</script>
+</body>
+</html>
