@@ -3,265 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MADA TOP UP</title>
-<meta name="description" content="Recharge de diamants Free Fire à Madagascar via MVola ou Orange Money.">
+<title>MADA TOP UP – Diamants Free Fire à Madagascar</title>
+<meta name="description" content="Recharge de diamants Free Fire à Madagascar. Payez en Ariary par MVola ou Orange Money, sans carte bancaire.">
+<meta name="theme-color" content="#120d1c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MADA TOP UP – Diamants Free Fire à Madagascar">
+<meta property="og:description" content="Paye en Ariary par MVola ou Orange Money, sans carte bancaire.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E💎%3C/text%3E%3C/svg%3E">
 <style>
+:root{--bg:#120d1c;--card:#1d1530;--line:#3a2b5a;--vio:#7c3aed;--jaune:#ffd400;--mut:#b4a8d0;--rouge:#ff5c6c;--vert:#25d366}
 *{box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#14101c;color:#fff;margin:0;padding:16px;text-align:center}
-.bg{position:fixed;top:0;left:0;width:100%;height:260px;background:linear-gradient(180deg,#3b1d5c,#14101c);background-size:cover;background-position:center;z-index:-1;opacity:.5}
-.bg{background-image:url('https://www.facebook.com/share/19ywh8fNNV/');}
-h1{color:#ffd400;font-weight:normal;font-size:26px;margin:8px 0}
-h2{color:#a78bfa;font-weight:normal;font-size:18px;margin:22px 0 10px}
-h3{font-weight:normal;color:#ff6b76;margin:8px 0}
-p,li,span,small{font-weight:normal}
-.tag{font-size:22px;color:#ffd400;font-weight:normal;line-height:1.3}
-.bio{color:#cfc6e8;font-size:14px}
-.waf{display:inline-flex;align-items:center;gap:6px;color:#25d366;text-decoration:none;font-size:14px;margin-bottom:8px}
-.tip{background:#241b38;border:1px solid #7c3aed;border-radius:10px;padding:10px;margin:12px auto;max-width:420px;font-size:13px;color:#e6dcff;min-height:48px}
-.why,.how{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:520px;margin:0 auto;text-align:left}
-.why div,.how div{background:#241b38;border:1px solid #3b2d5c;border-radius:8px;padding:8px;font-size:13px}
-.why b,.how b{color:#ffd400;font-weight:normal}
-.packs{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:520px;margin:0 auto}
-.p{background:#241b38;border:1px solid #3b2d5c;border-radius:10px;padding:10px;display:block;cursor:pointer}
-.p:has(input:checked){border-color:#ffd400;background:#33254f}
-.p em{color:#ff6b76;font-size:11px;font-style:normal}
-.p b{font-weight:normal;font-size:16px;color:#fff}
-.p small{display:block;color:#a99cc9;font-size:11px}
-.price{color:#ffd400;font-size:14px}
-.ic{font-size:18px}
-.note{color:#a99cc9;font-size:12px;max-width:420px;margin:8px auto}
-.total{display:flex;justify-content:space-between;max-width:420px;margin:10px auto;background:#241b38;border:1px solid #ffd400;border-radius:8px;padding:10px;font-size:15px}
-.ids{max-width:420px;margin:0 auto;display:grid;gap:8px}
-.ids input{background:#fff;color:#111;border:2px solid #ffd400}
-.ids input::placeholder{color:#777}
-input,select{width:100%;padding:10px;border-radius:8px;border:1px solid #3b2d5c;background:#1b1428;color:#fff;font-size:14px}
-.sec{max-width:420px;margin:12px auto;background:#241b38;border:1px solid #ff4655;border-radius:10px;padding:10px;text-align:left;font-size:13px}
-.sec li{margin:6px 0;color:#e6dcff;list-style:none}
-.pay{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:0 auto}
-.pay .p{display:flex;align-items:center;gap:8px;text-align:left}
-.pay .pr{display:block;color:#a78bfa;font-size:13px}
-button{background:#7c3aed;color:#fff;border:0;padding:12px 18px;border-radius:8px;font-size:15px;cursor:pointer;font-weight:normal;margin-top:10px}
-button.mini{background:#3b2d5c;padding:8px 12px;font-size:13px}
-.n{color:#a99cc9;font-size:12px;max-width:420px;margin:8px auto}
-.booyah{display:grid;gap:8px;max-width:420px;margin:0 auto}
-.booyah .p{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.socialcol{position:fixed;left:10px;bottom:20px;display:flex;flex-direction:column;gap:10px;z-index:20}
-.socialcol a{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#241b38;border:1px solid #7c3aed}
-.faq{max-width:520px;margin:0 auto;text-align:left}
-.fq{width:100%;text-align:left;background:#241b38;border:1px solid #3b2d5c;color:#fff;border-radius:8px;padding:10px;margin:6px 0;font-size:14px;display:flex;justify-content:space-between}
-.fa{display:none;background:#1b1428;border-radius:8px;padding:10px;font-size:13px;color:#cfc6e8;margin:-2px 0 6px}
-.fa.open{display:block}
-.box{background:#241b38;border:1px solid #3b2d5c;border-radius:10px;padding:12px}
-.trustbar{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;max-width:520px;margin:10px auto;font-size:12px;color:#cfc6e8}
-.trustbar span{background:#241b38;border:1px solid #3b2d5c;border-radius:20px;padding:6px 12px}
-.socialproof{max-width:420px;margin:10px auto;background:#241b38;border:1px solid #ffd400;border-radius:10px;padding:10px;font-size:13px;color:#e6dcff}
-.socialproof b{color:#ffd400;font-weight:normal}
-.stickycta{position:fixed;bottom:0;left:0;width:100%;background:#1b1428;border-top:1px solid #7c3aed;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30}
-.stickycta .price{font-size:16px}
-.stickycta button{margin:0;padding:12px 20px;font-size:15px}
-.urgency{color:#ff6b76;font-size:12px;max-width:420px;margin:6px auto}
-.testimonials{max-width:520px;margin:0 auto;display:grid;gap:8px}
-.testimonials .t{background:#241b38;border:1px solid #3b2d5c;border-radius:10px;padding:10px;font-size:13px;color:#cfc6e8;text-align:left}
-.testimonials .t b{color:#ffd400;font-weight:normal}
-.glow{position:fixed;bottom:0;left:0;width:100%;height:90px;background:linear-gradient(to top,rgba(255,255,255,.15),transparent);pointer-events:none}
-@media(max-width:600px){.stickycta{padding:8px 12px}.stickycta button{padding:10px 14px;font-size:14px}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#fff;font-family:system-ui,"Segoe UI",Roboto,sans-serif;line-height:1.45;padding-bottom:84px}
+.w{max-width:560px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(160deg,rgba(65,32,106,.55),transparent 80%);border-bottom:3px solid var(--jaune);padding:22px 0 20px}
+header .w{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+h1{margin:0;font-size:30px;line-height:1.05;color:var(--jaune);letter-spacing:-.5px}
+h1 small{display:block;font-size:14px;color:#fff;font-weight:400;letter-spacing:0;margin-top:6px}
+.wa{background:var(--vert);color:#06210f;text-decoration:none;font-weight:700;padding:9px 13px;border-radius:999px;font-size:14px;white-space:nowrap}
+.hero{padding:18px 0 4px}
+.hero p{margin:6px 0;color:var(--mut)}
+.hero .big{font-size:21px;color:#fff;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
+.st{display:flex;align-items:center;gap:10px;margin:28px 0 10px;font-size:18px;font-weight:700}
+.st i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--jaune);color:#1a1100;display:grid;place-items:center;font-style:normal;font-size:14px}
+h2.pl{margin:28px 0 10px;font-size:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pk{position:relative;display:block;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 10px;cursor:pointer;min-height:92px}
+.pk input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.pk:has(input:checked){border-color:var(--jaune);background:#30224d}
+.pk:has(input:focus-visible){outline:3px solid #fff;outline-offset:2px}
+.pk b{font-size:20px}
+.pk .pr{display:block;color:var(--jaune);font-weight:700;margin-top:2px}
+.pk small{display:block;color:var(--mut);font-size:12px}
+.bd{position:absolute;top:-9px;right:8px;background:var(--vio);color:#fff;font-size:11px;padding:2px 8px;border-radius:999px}
+.bd.o{background:var(--jaune);color:#1a1100;font-weight:700}
+.field{display:block;margin:10px 0}
+.field span{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+input[type=text],input[type=tel]{width:100%;padding:12px;border-radius:10px;border:2px solid var(--line);background:#1a1228;color:#fff;font-size:16px}
+input:focus-visible{outline:none;border-color:var(--jaune)}
+.bad{border-color:var(--rouge)!important}
+.err{color:var(--rouge);font-size:13px;min-height:18px;margin:4px 0}
+.pay{display:grid;gap:8px}
+.pm{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px;cursor:pointer}
+.pm:has(input:checked){border-color:var(--jaune);background:#30224d}
+.pm input{accent-color:var(--jaune);width:18px;height:18px}
+.pm div{flex:1}
+.pm b{display:block}
+.pm span{color:var(--mut);font-size:14px}
+.cp{background:#3a2b5a;color:#fff;border:0;border-radius:8px;padding:8px 12px;font-size:13px;cursor:pointer}
+.recap{background:var(--card);border:2px solid var(--jaune);border-radius:12px;padding:12px;margin:18px 0 10px}
+.recap div{display:flex;justify-content:space-between;padding:3px 0}
+.recap .t{font-size:18px;font-weight:700;color:var(--jaune);border-top:1px solid var(--line);margin-top:6px;padding-top:8px}
+.go{width:100%;background:var(--jaune);color:#1a1100;border:0;border-radius:12px;padding:15px;font-size:17px;font-weight:700;cursor:pointer}
+.go:hover{background:#ffe24d}
+.mini{background:var(--vio);color:#fff;border:0;border-radius:10px;padding:10px 14px;font-size:14px;cursor:pointer}
+.mini.alt{background:#3a2b5a}
+.more{display:block;margin:10px auto 0}
+.note{color:var(--mut);font-size:13px}
+.ok{display:none;background:#10301c;border:2px solid var(--vert);border-radius:12px;padding:12px;margin:12px 0}
+.ok.on{display:block}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0}
+.row div small{display:block;color:var(--mut)}
+.row .pr{color:var(--jaune);font-weight:700;white-space:nowrap}
+.vide{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px;color:var(--mut);font-size:14px}
+.rg{border:2px solid var(--rouge);border-radius:12px;padding:12px 14px;background:#2a1220}
+.rg h3{margin:0 0 6px;color:var(--rouge);font-size:16px}
+.rg ul{margin:0;padding-left:18px}
+.rg li{margin:5px 0;font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:6px 0}
+summary{cursor:pointer;padding:12px;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--jaune);font-weight:700}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 12px 12px;color:var(--mut);font-size:14px}
+.trk{display:flex;gap:8px}
+.trk input{flex:1}
+footer{margin-top:34px;padding:22px 0;border-top:1px solid var(--line);text-align:center;color:var(--mut);font-size:13px}
+.soc{display:flex;justify-content:center;gap:14px;margin-bottom:10px}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#1a1228;border-top:2px solid var(--vio);padding:10px 16px;z-index:20}
+.bar .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0}
+.bar b{color:var(--jaune);font-size:18px}
+.bar small{display:block;color:var(--mut);font-size:12px}
+.bar .go{width:auto;padding:12px 18px;font-size:15px}
+.row .mini{flex:none}
+.fond{position:fixed;inset:0;z-index:-2;background:#120d1c url("data:image/jpeg;base64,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") center 15%/cover no-repeat;filter:brightness(.55) blur(1px)}
+.voile{position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,13,28,.6),rgba(18,13,28,.93) 65%)}
+.lg{width:44px;height:44px;border-radius:10px;object-fit:cover;flex:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div class="fond"></div><div class="voile"></div>
 
-<div class="bg"></div>
+<header><div class="w">
+<h1>MADA TOP UP<small>Diamants Free Fire, payés en Ariary</small></h1>
+<a class="wa" href="https://wa.me/261326207067?text=Bonjour%20MADA%20TOP%20UP%2C%20j%27ai%20une%20question%20avant%20de%20payer." target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
 
-<a class="waf" href="https://wa.me/261326207067?text=Bonjour%20MADA%20TOP%20UP%2C%20j%27ai%20une%20question%20avant%20de%20payer." target="_blank">💬 WhatsApp</a>
+<div class="w">
 
-<header><h1>MADA TOP UP</h1><p class="bio">Recharge ouverte · Recharge tes diamants sans compte bancaire</p></header>
-
-<section>
-<p class="tag">Recharge diamant<br>sur <i>Free Fire</i></p>
-<p class="bio">Recharge tes diamants sans compte bancaire dans ce site</p>
-<div class="tip"><b>Astuce</b> — <span id="tipTxt">Évitez les achats impulsifs : attendez 24 h avant de dépenser.</span></div>
-<div class="trustbar">
-<span>🔒 Paiement sécurisé</span><span>⚡ Livraison rapide</span><span>💬 Support WhatsApp</span><span>✔ Garantie</span>
-</div>
-<div class="socialproof"><b>⭐ 4,8/5</b> — Plus de 500 recharges livrées à Madagascar.</div>
-<p class="bio">✔ Paiement vérifié avant livraison · ✔ ID joueur uniquement · ✔ Mot de passe jamais demandé · ✔ Livraison dès vérification</p>
+<section class="hero">
+<p class="big">Recharge tes diamants avec MVola ou Orange Money, sans carte bancaire.</p>
+<p>Il te faut seulement ton ID joueur. On ne demande jamais ton mot de passe.</p>
+<ul class="chips">
+<li>Prix en Ariary</li><li>MVola et Orange Money</li><li>Livraison après vérification du paiement</li><li>Support sur WhatsApp</li>
+</ul>
 </section>
 
-<main>
-<h2>1 · Pourquoi nous choisir</h2>
-<div class="why">
-<div><b>Prix clairs</b><br>Prix affichés en Ariary, sans surprise.</div>
-<div><b>Paiement local</b><br>MVola et Orange Money acceptés.</div>
-<div><b>Sécurité</b><br>ID uniquement, mot de passe jamais demandé.</div>
-<div><b>Support</b><br>Question avant achat ou problème de paiement : on répond.</div>
-<div><b>Suivi</b><br>Numéro de commande pour vérifier le statut.</div>
-<div><b>Rapidité</b><br>Livraison dès que le paiement est vérifié.</div>
-<div><b>Garantie</b><br>Corrigé ou remboursé si le problème vient de l’administrateur.</div>
-<div><b>Simple</b><br>Étapes claires, sans compte à créer.</div>
-</div>
-
-<h2>2 · Comment ça marche</h2>
-<div class="how">
-<div><b>1</b> Choisissez votre pack</div>
-<div><b>2</b> Remplissez votre ID et vos infos</div>
-<div><b>3</b> Payez par MVola ou Orange Money</div>
-<div><b>4</b> Envoyez le reçu sur WhatsApp</div>
-</div>
-
-<h2>Votre compte joueur</h2>
-<div class="ids">
-<input id="pn" placeholder="Nom de joueur (pseudo)" maxlength="30" required>
-<input id="id" placeholder="ID joueur, ex : 1234567890" inputmode="numeric" required>
-</div>
-
-<h2>3 · Choisissez votre pack</h2>
-<div class="packs" id="packs"></div>
-<button type="button" class="mini" id="plus">+ Plus de packs</button>
-<p class="note">Les packs marqués « Officiel » sont ceux proposés directement dans le jeu. Les autres montants sont préparés en combinant des packs officiels.</p>
-<div class="total"><span>Total à payer</span><span id="tot">5 500 Ar</span></div>
-
-<h2>4 · Largage spécial</h2>
-<div class="booyah">
-<div class="p"><div><b>🎁 Largage spécial</b><br><small>Offre à 0,99 $ · contenu variable</small></div><span class="price">5 100 Ar</span><button class="mini" onclick="cmdPass('Largage spécial - 5 100 Ar')">Commander</button></div>
-</div>
-<p class="note">Le contenu du Largage spécial varie selon l’offre (103, 162, 364 ou 468 💎).</p>
-
-<h2>5 · Booyah Pass</h2>
-<div class="booyah">
-<div class="p"><div><b>🏆 Booyah Pass Premium</b><br><small>4,99 $</small></div><span class="price">25 800 Ar</span><button class="mini" onclick="cmdPass('Booyah Pass Premium - 25 800 Ar')">Commander</button></div>
-<div class="p"><div><b>👑 Booyah Pass Premium Plus</b><br><small>9,99 $</small></div><span class="price">51 700 Ar</span><button class="mini" onclick="cmdPass('Booyah Pass Premium Plus - 51 700 Ar')">Commander</button></div>
-</div>
-
-<h2>6 · Option de paiement</h2>
-<div class="pay">
-<label class="p"><input type="radio" name="m" value="MVola" checked><div><b>MVola</b><span class="pr">034 01 588 55</span></div></label>
-<label class="p"><input type="radio" name="m" value="Orange Money"><div><b>Orange Money</b><span class="pr">032 62 07 06 7</span></div></label>
-</div>
-
-<h2>Vos informations de paiement</h2>
-<div class="ids">
-<input id="pnum" placeholder="Numéro utilisé pour le paiement" inputmode="tel" required>
-<input id="pname" placeholder="Nom du titulaire du numéro" maxlength="40" required>
-</div>
-
-<p class="urgency">⏳ Offre valable aujourd’hui — stock limité sur certains packs.</p>
-
-<button type="button" onclick="envoyer()">Recharger maintenant</button>
-<p class="n">Après validation, vérifiez votre commande puis envoyez-la sur WhatsApp avec la capture du reçu.</p>
-
-<div class="sec">
-<h3>⚠️ Règles</h3>
-<ul>
-<li><b>01</b> — Les ventes seront validées une fois l’argent transféré.</li>
-<li><b>02</b> — Les achats annulés (si les problèmes ne viennent pas de l’administrateur) ne seront remboursés qu’à moitié.</li>
-<li><b>03</b> — Vérifiez bien votre ID avant d’effectuer un achat.</li>
-</ul>
-</div>
-
-<h2>Suivre ma commande</h2>
-<div class="box">
-<input id="trackId" placeholder="N° de commande, ex : MT-XXXX">
-<button class="mini" onclick="suivre()">Vérifier</button>
-<p class="n" id="trackRes">Entrez votre numéro de commande pour voir le statut.</p>
-</div>
-
-<h2>Questions fréquentes</h2>
-<div class="faq" id="faq"></div>
-
-<h2>Ce que disent nos clients</h2>
-<div class="testimonials">
-<div class="t"><b>⭐⭐⭐⭐⭐</b><br>« Recharge reçue en moins de 10 minutes, service sérieux. » — Andry, Antananarivo</div>
-<div class="t"><b>⭐⭐⭐⭐⭐</b><br>« Prix clairs, paiement MVola facile, je recommande. » — Fanja, Toamasina</div>
-<div class="t"><b>⭐⭐⭐⭐</b><br>« Bon suivi, j’ai pu vérifier ma commande sur WhatsApp. » — Mamy, Mahajanga</div>
-</div>
-</main>
-
-<div class="stickycta">
-<span class="price" id="stickyPrice">5 500 Ar</span>
-<button onclick="envoyer()">Recharger maintenant</button>
-</div>
-
-<div class="socialcol">
-<a href="https://www.facebook.com/share/19wDXaQLk7/" target="_blank" aria-label="Facebook">
-<svg viewBox="0 0 24 24" width="24" height="24"><path fill="#1877f2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
-<a href="https://wa.me/261326207067" target="_blank" aria-label="WhatsApp">
-<svg viewBox="0 0 24 24" width="24" height="24"><path fill="#25d366" d="M12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0zm0 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
-<a href="https://vm.tiktok.com/ZS951xnS1Xy6n-wS0yA/" target="_blank" aria-label="TikTok">
-<svg viewBox="0 0 24 24" width="24" height="24"><path fill="#fff" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.8a5.8 5.8 0 0 0-.8-.1 5.7 5.7 0 1 0 5.7 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></a>
-</div>
-
-<div class="glow"></div>
-
-<script>
-const packs=[
-["25",1400,""],["50",2750,""],["100",5500,"Officiel"],["150",8200,""],["200",10900,""],["300",16300,""],
-["310",16800,"Officiel"],["350",19000,""],["400",21700,""],["500",27100,""],["520",28100,"Officiel"],
-["600",32500,""],["700",37900,""],["800",43200,""],["1000",50900,""],["1060",53900,"Officiel"],
-["1500",76400,""],["2000",101700,""],["2180",107200,"Officiel"],["3000",147500,""],["4000",196700,""],
-["5000",245900,""],["5600",267600,"Officiel"],["7000",334400,""],["10000",477700,""],["11500",535100,"Officiel"]
-];
-const fmt=n=>n.toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' ')+' Ar';
-let shown=8;
-function render(){
-document.getElementById('packs').innerHTML=packs.slice(0,shown).map((p,i)=>
-`<label class="p"><em>${p[2]}</em><input type="radio" name="pack" value="${p[0]}" data-prix="${p[1]}" ${i==2?'checked':''} onchange="maj()"><span class="ic">💎</span><b>${p[0]}</b><small>diamants</small><span class="price">${fmt(p[1])}</span></label>`).join('');
-maj();
-}
-function maj(){
-const c=document.querySelector('input[name=pack]:checked');
-document.getElementById('tot').textContent=c?fmt(+c.dataset.prix):'—';
-document.getElementById('stickyPrice').textContent=c?fmt(+c.dataset.prix):'—';
-}
-document.getElementById('plus').onclick=()=>{shown=packs.length;render();document.getElementById('plus').style.display='none';};
-function cmdPass(t){
-const msg='Bonjour MADA TOP UP, je veux commander : '+t+'. Mon pseudo et mon ID joueur : ';
-window.open('https://wa.me/261326207067?text='+encodeURIComponent(msg),'_blank');
-}
-function envoyer(){
-const c=document.querySelector('input[name=pack]:checked');
-const pn=document.getElementById('pn').value.trim();
-const id=document.getElementById('id').value.trim();
-const num=document.getElementById('pnum').value.trim();
-const nom=document.getElementById('pname').value.trim();
-const m=document.querySelector('input[name=m]:checked').value;
-if(!c||!pn||!id||!num||!nom){alert('Remplissez tous les champs et choisissez un pack.');return;}
-const ref='MT-'+Math.random().toString(36).slice(2,7).toUpperCase();
-const msg=`Bonjour MADA TOP UP,\nCommande : ${ref}\nPack : ${c.value} diamants\nTotal : ${fmt(+c.dataset.prix)}\nPseudo : ${pn}\nID joueur : ${id}\nPaiement : ${m}\nNuméro payé : ${num}\nTitulaire : ${nom}\nJe vais envoyer la capture du reçu.`;
-window.open('https://wa.me/261326207067?text='+encodeURIComponent(msg),'_blank');
-document.getElementById('trackRes').textContent='Votre numéro de commande : '+ref+' — gardez-le pour le suivi.';
-}
-function suivre(){
-const t=document.getElementById('trackId').value.trim();
-document.getElementById('trackRes').textContent=t?('Commande '+t+' : envoyez ce numéro sur WhatsApp pour connaître le statut.'):'Entrez votre numéro de commande.';
-}
-const astuces=[
-"Évitez les achats impulsifs : attendez 24 h avant de dépenser.",
-"Participez aux événements hebdomadaires pour gagner plus de récompenses.",
-"Utilisez les codes promo officiels pour obtenir des bonus.",
-"Regardez nos vidéos TikTok pour des astuces de jeu et des offres.",
-"Vérifiez toujours votre ID joueur avant de payer.",
-"Gardez la capture de votre reçu MVola ou Orange Money.",
-"Les packs « Officiel » sont ceux proposés directement dans le jeu.",
-"Ne donnez jamais votre mot de passe Free Fire à personne."
-];
-let ti=0;
-function tourne(){
-document.getElementById('tipTxt').textContent=astuces[ti%astuces.length];
-ti++;
-}
-setInterval(tourne,7000);
-const faq=[
-["Comment ça marche ?","Choisissez un pack, remplissez votre ID et vos informations de paiement, validez, puis envoyez la commande sur WhatsApp avec la capture du reçu."],
-["Combien de temps pour recevoir les diamants ?","La livraison se fait dès que le paiement est vérifié. Envoyez la capture du reçu juste après le paiement."],
-["Est-ce que je dois donner mon mot de passe ?","Non. Jamais. Seul l’ID joueur est nécessaire."],
-["Que se passe-t-il si je me trompe d’ID ?","Vérifiez deux fois avant de payer, car une erreur est difficile à récupérer."],
-["Puis-je payer avec MVola ou Orange Money ?","Oui. Les deux sont acceptés. Envoyez toujours la capture du reçu."],
-["Puis-je annuler ma commande ?","Si l’annulation ne vient pas d’une faute de l’administrateur, le remboursement est limité à la moitié."],
-["Comment suivre ma commande ?","Gardez le numéro de commande affiché après validation et demandez le statut sur WhatsApp."],
-["Y a-t-il une garantie ?","Oui. Si le problème vient de l’administrateur, la commande est corrigée ou remboursée."]
-];
-document.getElementById('faq').innerHTML=faq.map(f=>
-`<button class="fq" onclick="this.nextElementSibling.classList.toggle('open')"><span>${f[0]}</span><b>+</b></button><div class="fa"><p>${f[1]}</p></div>`).join('');
-render();
-</script>
-</body>
-</html>
+<h2 class="st"><i>1</i>Ton compte joueur</h2>
+<label class="field"><span>Pseudo en jeu</span><input type="text" id="pn" placeholder="Ton pseudo Free Fire" maxlength="30" autocomplete="off"></label>
+<label class="field"><span>ID joueur (8 à 12 chiffres)</span><input type="text" id="id" placeholder="Ex : 1234567890" inputmode="numeric" maxlength="12" autocomplete=
